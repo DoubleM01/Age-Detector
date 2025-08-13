@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Black">
+    <option name="sdkName" value="Remote Python 3.12.3 Docker (nvcr.io/nvidia/tensorflow:25.01-tf2-py3) (3)" />
+  </component>
+  <component name="ProjectRootManager" version="2" project-jdk-name="Python 3.11 virtualenv at C:\Users\USER\AppData\Local\Programs\Python\Python311\partcrafter_env" project-jdk-type="Python SDK" />
+</project>
